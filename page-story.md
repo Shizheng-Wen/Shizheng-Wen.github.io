@@ -19,7 +19,7 @@ Hi, I'm Shizheng. Today's world models learn what the physical world looks like.
 - **GAOT** (Architecture, NeurIPS 2025). A geometry-aware operator transformer: an efficient, accurate neural surrogate for PDEs on arbitrary domains. [Project](https://camlab-ethz.github.io/GAOT/) · [Paper](https://arxiv.org/abs/2505.18781) · [Code](https://github.com/shizheng-wen/GAOT)
 - **TensorMesh** (Infrastructure, ICML 2026). Differentiable, GPU-native finite elements in PyTorch. It generates training data and evaluates physics losses inside the training loop. [Project](https://www.tensor-mesh.com/) · [Paper](https://arxiv.org/abs/2602.05052) · [Code](https://github.com/camlab-ethz/TensorMesh)
 - **torch-sla** (Infrastructure, ICML WS 2026). Differentiable sparse linear algebra for PyTorch, with adjoint solvers and sparse tensor parallelism. [Project](https://www.torchsla.com/) · [Paper](https://arxiv.org/abs/2601.13994) · [Code](https://github.com/sparsexlab/torch-sla)
-- **Preconditioned PINO** (Training, arXiv 2026). Label-free training from the governing equations alone. Multigrid preconditioning lets it match supervised accuracy. [Paper](https://arxiv.org/abs/2609.36216) · [Code](https://github.com/camlab-ethz/TensorPILS)
+- **Preconditioned PINO** (Training, ICLR 2027). Label-free training from the governing equations alone. Multigrid preconditioning lets it match supervised accuracy. [Paper](https://arxiv.org/abs/2609.36216) · [Code](https://github.com/camlab-ethz/TensorPILS)
 
 <!-- In the past, I have had the honor of working with Prof. [Earl Dowell](https://mems.duke.edu/faculty/earl-dowell) at Duke University, and Prof. [Wanlin Guo](https://ifs.nuaa.edu.cn/ifs/2021/1119/c16705a279074/page.htm) and Prof. [Xianglei Liu](https://scholar.google.com/citations?hl=en&user=RxW3otEAAAAJ&view_op=list_works&sortby=pubdate) at NUAA. -->
 
@@ -33,6 +33,8 @@ Hi, I'm Shizheng. Today's world models learn what the physical world looks like.
 
 
 ## News
++ Dec 2026: Two papers ("[Preconditioned Physics-Informed Neural Operator Training](https://arxiv.org/abs/2609.36216)" and "[Does Transolver really need a Transformer?](https://arxiv.org/abs/2609.32525)") accepted at **ICLR 2027**.
+
 + Sep 2026: One paper "[Preconditioned Physics-Informed Neural Operator Training](https://arxiv.org/abs/2609.36216)" is now available on arXiv.
 
 + Sep 2026: One paper "[Does Transolver really need a Transformer?](https://arxiv.org/abs/2609.32525)" is now available on arXiv.
@@ -64,9 +66,9 @@ Hi, I'm Shizheng. Today's world models learn what the physical world looks like.
 
 Filter buttons: Featured (default) · All · Neural Operators · Differentiable Solvers · Applications.
 
-+ Preconditioned Physics-Informed Neural Operator Training, Shizheng Wen^*, Siddhartha Mishra, Marius Zeinhofer^*, arXiv preprint, 2026. [arXiv](https://arxiv.org/abs/2609.36216) · [code](https://github.com/camlab-ethz/TensorPILS) — *Tags: Featured, Neural Operators*
++ Preconditioned Physics-Informed Neural Operator Training, Shizheng Wen^*, Siddhartha Mishra, Marius Zeinhofer^*, ICLR 2027. [arXiv](https://arxiv.org/abs/2609.36216) · [code](https://github.com/camlab-ethz/TensorPILS) — *Tags: Featured, Neural Operators*
 
-+ Does Transolver really need a Transformer?, Shizheng Wen, Siddhartha Mishra, arXiv preprint, 2026. [arXiv](https://arxiv.org/abs/2609.32525) · [code](https://github.com/Shizheng-Wen/flashslice) — *Tags: Featured, Neural Operators*
++ Does Transolver really need a Transformer?, Shizheng Wen, Siddhartha Mishra, ICLR 2027. [arXiv](https://arxiv.org/abs/2609.32525) · [code](https://github.com/Shizheng-Wen/flashslice) — *Tags: Featured, Neural Operators*
 
 + Learning, Solving and Optimizing PDEs with TensorGalerkin: an efficient high-performance Galerkin assembly algorithm, Shizheng Wen^*, Mingyuan Chi^*, Tianwei Yu, Ben Moseley, Mike Yan Michelis, Pu Ren, Hao Sun, Siddhartha Mishra, ICML 2026. [arXiv](https://arxiv.org/abs/2602.05052)· [code](https://github.com/camlab-ethz/TensorMesh) · [project](https://www.tensor-mesh.com/) — *Tags: Featured, Differentiable Solvers*
 
